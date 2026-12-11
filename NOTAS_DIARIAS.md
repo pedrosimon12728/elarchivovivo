@@ -949,3 +949,22 @@ Un tribunal de Tegucigalpa ordenó la captura inmediata de Marco Antonio Zelaya 
 China ejecutó a Yang Youlin, exdirector ejecutivo adjunto de la Zona de Desarrollo Económico y Tecnológico de Nanjing, luego de que el Tribunal Supremo Popular aprobara su condena a muerte. Fue condenado en julio por cohecho activo y pasivo, malversación, apropiación de fondos públicos, abuso de poder y lavado de dinero, por unos 2.214 millones de yuanes (unos US$330 millones). Su apelación fue rechazada en septiembre. Las ejecuciones por corrupción son poco frecuentes en China, donde la pena de muerte suele suspenderse.
 
 **Fuentes:** [China Daily — Former Nanjing official executed for accepting $330 million in bribes](https://global.chinadaily.com.cn/a/202612/09/WS6b19259de4b03ebf851a13bb.html) · [Infobae — Purga en China: ejecutaron a un ex funcionario que cobró USD 325 millones en sobornos](https://www.infobae.com/america/mundo/2026/12/10/purga-en-china-ejecutaron-a-un-ex-funcionario-que-cobro-usd-325-millones-en-sobornos-durante-tres-decadas/)
+
+---
+
+## 10.12.2026
+
+### Reformalizan a Joaquín Lavín León: el perjuicio fiscal sube a más de $257 millones — Chile
+El 7° Juzgado de Garantía de Santiago reformalizó al exdiputado Joaquín Lavín León por fraude al fisco, tráfico de influencias y falsificación, entre otros delitos. Según la Fiscalía Oriente, el perjuicio supera los $257 millones. El eje de la causa es el presunto desvío de asignaciones parlamentarias a la plataforma SocialTazk y a tareas electorales de la UDI, por al menos $187,5 millones. A eso se suman asesorías por $39,5 millones que no se habrían hecho. La fiscal Constanza Encina agregó un nuevo delito por facturas falsas rendidas al Congreso. También se reformalizó a su exasesor Arnaldo Domínguez, que está en prisión preventiva, y a la esposa de este.
+
+**Fuentes:** [Cooperativa — Reformalizan a Joaquín Lavín León y elevan a más de 257 millones de pesos el perjuicio fiscal](https://www.cooperativa.cl/noticias/pais/judicial/denuncias-de-corrupcion/reformalizan-a-joaquin-lavin-leon-y-elevan-a-mas-de-257-millones-de/2026-12-10/155540.html) · [La Tercera — Joaquín Lavín León enfrenta reformalización por presunto fraude al Fisco](https://www.latercera.com/nacional/noticia/joaquin-lavin-leon-enfrenta-reformalizacion-por-presunto-fraude-al-fisco/)
+
+### Seguimiento — Ueno Bank: en prisión preventiva el exministro de Economía de Santiago Peña — Paraguay
+Carlos Fernández Valdovinos, ministro de Economía de Santiago Peña entre 2023 y marzo de 2026, fue detenido el 27 de noviembre en Asunción. Al día siguiente, el juez Osmar Legal le dictó prisión preventiva. La Fiscalía lo imputó por lesión de confianza, administración en provecho propio, asociación criminal, lavado de activos y cohecho. Según la acusación, el depósito de 250.000 millones de guaraníes en Ueno Bank estaría vinculado a un contrato con el Grupo Vázquez, que controlaba el banco. El juez también ordenó congelar sus cuentas.
+
+**Fuentes:** [Infobae — Caso Ueno Bank: la Fiscalía de Paraguay imputó a Carlos Fernández Valdovinos](https://www.infobae.com/america/america-latina/2026/11/28/caso-ueno-bank-la-fiscalia-de-paraguay-imputo-a-carlos-fernandez-valdovino-exministro-de-economia-de-santiago-pena/) · [Infobae/EFE — Juez impone prisión preventiva a exministro de Paraguay por el caso de Ueno bank](https://www.infobae.com/america/agencias/2026/11/28/juez-impone-prision-preventiva-a-exministro-de-paraguay-por-el-caso-de-ueno-bank/)
+
+### Investigan por corrupción a la exministra de Defensa de Albania; su marido, detenido — Albania
+La Fiscalía de Albania abrió una investigación por corrupción y lavado de dinero contra la exministra de Defensa Olta Xhaçka y su marido, Artan Gaçi. Según la Fiscalía, el dinero sospechoso suma unos 209 millones de lek (cerca de US$2,5 millones). Gaçi fue detenido. La Fiscalía no ha pedido al Parlamento autorización para detener a Xhaçka.
+
+**Fuentes:** [Al Jazeera — Albanian prosecutors probe former defence minister for corruption](https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption) · [Tirana Times — Former Defense Minister Xhaçka Under Corruption Investigation](https://www.tiranatimes.com/former-defense-minister-xhacka-under-corruption-investigation/)
