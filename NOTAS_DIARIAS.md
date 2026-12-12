@@ -968,3 +968,17 @@ Carlos Fernández Valdovinos, ministro de Economía de Santiago Peña entre 2023
 La Fiscalía de Albania abrió una investigación por corrupción y lavado de dinero contra la exministra de Defensa Olta Xhaçka y su marido, Artan Gaçi. Según la Fiscalía, el dinero sospechoso suma unos 209 millones de lek (cerca de US$2,5 millones). Gaçi fue detenido. La Fiscalía no ha pedido al Parlamento autorización para detener a Xhaçka.
 
 **Fuentes:** [Al Jazeera — Albanian prosecutors probe former defence minister for corruption](https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption) · [Tirana Times — Former Defense Minister Xhaçka Under Corruption Investigation](https://www.tiranatimes.com/former-defense-minister-xhacka-under-corruption-investigation/)
+
+---
+
+## 11.12.2026
+
+### Detienen a seis jefes de la Policía Bonaerense por quedarse con el dinero de los servicios extra de sus subordinados — Argentina
+Seis integrantes de la cúpula del Grupo de Prevención Motorizada de la Policía Bonaerense fueron detenidos el 10 de diciembre: dos comisarios mayores, dos comisarios inspectores y dos oficiales. Según la investigación, exigían a sus subordinados parte o la totalidad del pago por servicios adicionales en recitales, y también se les atribuye el robo de combustible de patrulleros. La fiscal Cecilia Corfield los investiga por extorsión, asociación ilícita y malversación de fondos públicos. El juez Federico Atencio, de La Plata, autorizó las detenciones. El gobernador Axel Kicillof dijo que no tolerará "ningún hecho de corrupción".
+
+**Fuentes:** [Perfil — Detuvieron a seis jefes policiales bonaerenses acusados de quedarse con el dinero de los adicionales en recitales](https://www.perfil.com/sociedad/detuvieron-a-seis-jefes-policiales-bonaerenses-acusados-de-quedarse-con-el-dinero-de-los-adicionales-en-recitales-aFGq82B5xCAn) · [BAE Negocios — Detuvieron a seis jefes de la Bonaerense por una presunta red de extorsión a policías](https://www.baenegocios.com/sociedad/detuvieron-a-seis-jefes-de-la-bonaerense-por-una-presunta-red-de-extorsion-a-policias/) · [Infobae — Kicillof: "No vamos a tolerar corrupción"](https://infobae.com/sociedad/policiales/2026/12/11/kicillof-hablo-sobre-el-escandalo-que-involucro-a-policias-de-la-bonaerense-no-vamos-a-tolerar-corrupcion)
+
+### Dos años de prisión para la exjefa de gabinete de Newsom por desviar fondos de campaña de Becerra — Estados Unidos
+Un juez federal de Sacramento condenó a dos años de prisión a Dana Williamson, exjefa de gabinete del gobernador de California Gavin Newsom. Según la Fiscalía, ella, un exjefe de gabinete de Xavier Becerra y un consultor sacaron unos US$225.000 de una cuenta de campaña inactiva de Becerra para beneficio personal de ese exjefe de gabinete. Williamson se declaró culpable de conspiración para cometer fraude bancario y electrónico, de presentar una declaración de impuestos falsa y de mentir a un agente federal. Deberá pagar US$729.523 en restitución y entrar a prisión el 21 de enero. Ni Newsom ni Becerra están acusados.
+
+**Fuentes:** [CalMatters — Former Becerra aide sentenced to 2 years in prison in scheme to defraud his campaign](https://calmatters.org/politics/2026/12/becerra-consultant-williamson-sentencing/) · [ABC7 — Gov. Newsom's former chief of staff Dana Williamson sentenced in corruption case](https://abc7.com/post/gov-newsoms-former-chief-staff-dana-williamson-sentenced-corruption-case/20143751/)
