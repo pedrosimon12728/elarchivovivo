@@ -982,3 +982,17 @@ Seis integrantes de la cúpula del Grupo de Prevención Motorizada de la Policí
 Un juez federal de Sacramento condenó a dos años de prisión a Dana Williamson, exjefa de gabinete del gobernador de California Gavin Newsom. Según la Fiscalía, ella, un exjefe de gabinete de Xavier Becerra y un consultor sacaron unos US$225.000 de una cuenta de campaña inactiva de Becerra para beneficio personal de ese exjefe de gabinete. Williamson se declaró culpable de conspiración para cometer fraude bancario y electrónico, de presentar una declaración de impuestos falsa y de mentir a un agente federal. Deberá pagar US$729.523 en restitución y entrar a prisión el 21 de enero. Ni Newsom ni Becerra están acusados.
 
 **Fuentes:** [CalMatters — Former Becerra aide sentenced to 2 years in prison in scheme to defraud his campaign](https://calmatters.org/politics/2026/12/becerra-consultant-williamson-sentencing/) · [ABC7 — Gov. Newsom's former chief of staff Dana Williamson sentenced in corruption case](https://abc7.com/post/gov-newsoms-former-chief-staff-dana-williamson-sentenced-corruption-case/20143751/)
+
+---
+
+## 12.12.2026
+
+### Operación Spider: 33 detenidos por una trama de corrupción para colocar narcotraficantes como estibadores en el puerto de Valencia — España
+La Policía Nacional detuvo a 33 personas en Valencia, Oviedo y Algeciras, en una nueva fase de la Operación Spider. Se investiga una presunta trama de corrupción en el acceso a puestos de estibador en el puerto de Valencia, que habría servido para infiltrar a narcotraficantes. Los delitos investigados son organización criminal, corrupción entre particulares y falsedad documental. Entre los detenidos está Antolín Goya, coordinador general de la Coordinadora Estatal de Estibadores Portuarios. El sindicato niega haber participado en fraudes en el ingreso de nuevos estibadores. La causa es secreta, y 13 detenidos ya declararon ante el juez. La operación empezó en septiembre de 2025, con 81 detenidos y 4,5 toneladas de cocaína incautadas.
+
+**Fuentes:** [Infobae/EFE — La Policía detiene a 33 personas por introducir a narcos en el Puerto de València](https://www.infobae.com/espana/agencias/2026/12/10/la-policia-detiene-a-33-personas-por-introducir-a-narcos-en-el-puerto-de-valencia/) · [Infobae/EFE — Varios detenidos por introducir a narcos en el puerto de Valencia declaran ante el juez](https://infobae.com/espana/agencias/2026/12/11/varios-detenidos-por-introducir-a-narcos-en-el-puerto-de-valencia-declaran-ante-el-juez)
+
+### Consulta de la Contraloría: el 63,3% cree que Chile es "bastante o totalmente corrupto" y apunta a los municipios — Chile
+Según la consulta ciudadana de la Contraloría General de la República, en la que participaron 12.407 personas, el 63,3% considera que Chile es un país "bastante" o "totalmente" corrupto. El 61,6% cree que hoy hay más corrupción que hace un año. Los municipios y las compras públicas aparecen como los sectores más vulnerables. La principal razón para no denunciar fue la desconfianza en las instituciones.
+
+**Fuentes:** [El Dínamo — Informe de Contraloría revela que el 63% de los chilenos considera que el país es corrupto](https://www.eldinamo.cl/pais/2026/12/09/informe-de-contraloria-revela-que-el-63-de-los-chilenos-considera-que-el-pais-es-corrupto/) · [La Tribuna — Consulta de Contraloría: 63,3% percibe que Chile es un país corrupto y apunta a los municipios](https://www.latribuna.cl/politica/2026/12/09/consulta-de-contraloria-63-3-percibe-que-chile-es-un-pais-corrupto-y-apunta-a-los-municipios.html)
