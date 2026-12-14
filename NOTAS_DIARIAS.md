@@ -996,3 +996,17 @@ La Policía Nacional detuvo a 33 personas en Valencia, Oviedo y Algeciras, en un
 Según la consulta ciudadana de la Contraloría General de la República, en la que participaron 12.407 personas, el 63,3% considera que Chile es un país "bastante" o "totalmente" corrupto. El 61,6% cree que hoy hay más corrupción que hace un año. Los municipios y las compras públicas aparecen como los sectores más vulnerables. La principal razón para no denunciar fue la desconfianza en las instituciones.
 
 **Fuentes:** [El Dínamo — Informe de Contraloría revela que el 63% de los chilenos considera que el país es corrupto](https://www.eldinamo.cl/pais/2026/12/09/informe-de-contraloria-revela-que-el-63-de-los-chilenos-considera-que-el-pais-es-corrupto/) · [La Tribuna — Consulta de Contraloría: 63,3% percibe que Chile es un país corrupto y apunta a los municipios](https://www.latribuna.cl/politica/2026/12/09/consulta-de-contraloria-63-3-percibe-que-chile-es-un-pais-corrupto-y-apunta-a-los-municipios.html)
+
+---
+
+## 13.12.2026
+
+### Seguimiento — Operación Spider: prisión sin fianza para la cúpula de la estiba valenciana, incluido un directivo de Cosco — España
+El Juzgado de Instrucción 15 de Valencia envió a prisión provisional sin fianza a cuatro de los 13 detenidos que pasaron ante el juez por la infiltración de narcotraficantes en el puerto de Valencia. El motivo es el riesgo de que vuelvan a delinquir. Según la prensa, entre ellos están Gustavo Ferrer, vicepresidente de Cosco Shipping Ports Spain, y Daniel Llera, gerente del Centro Portuario de Empleo. El juez habla de un "sistema corrupto" para colocar estibadores al servicio del narcotráfico. Los otros nueve quedaron en libertad provisional, con firma mensual.
+
+**Fuentes:** [El Mercantil — La justicia decreta prisión provisional sin fianza para la cúpula de la estiba valenciana](https://elmercantil.com/2026/12/11/prision-estiba-puerto-valencia-narcos/) · [El Español — El vicepresidente de Cosco en España participó en un "sistema corrupto" para colocar a narcoestibadores, según el juez](https://www.elespanol.com/valencia/20261212/vicepresidente-cosco-espana-participo-sistema-corrupto-colocar-narcoestibadores-juez/1003744491879_0.html)
+
+### El liquidador del Ministerio de la Igualdad presenta 38 nuevas denuncias por presunta corrupción del gobierno anterior — Colombia
+John Milton Rodríguez, liquidador del Ministerio de la Igualdad creado por el gobierno de Gustavo Petro, anunció más de 38 nuevas denuncias por presunta corrupción, detrimento patrimonial y delitos contra el patrimonio público. Pidió a la Contraloría, la Procuraduría y la Fiscalía que abran investigaciones. Antes ya había denunciado ante la Fiscalía a Juliana y Verónica Guerrero por su participación en el consejo de FonIgualdad, el fondo del ministerio. Son denuncias: las autoridades todavía deben determinar si hubo delitos.
+
+**Fuentes:** [Infobae — Liquidador del Ministerio de la Igualdad denunció 38 nuevos casos de presunta corrupción](https://www.infobae.com/colombia/2026/12/13/liquidador-del-ministerio-de-la-igualdad-denuncio-38-nuevos-casos-de-presunta-corrupcion-durante-el-gobierno-petro-esto-encontro/) · [El Tiempo — Liquidador denunció ante la Fiscalía a hermanas Guerrero](https://www.eltiempo.com/politica/gobierno/liquidador-del-ministerio-de-la-igualdad-denuncio-ante-la-fiscalia-a-hermanas-guerrero-por-presunta-participacion-irregular-en-comites-3596053)
