@@ -1134,3 +1134,12 @@ La FGR detuvo a Carlos Aguirre Morales, exfuncionario de la Secretaría de Finan
 Por orden de la Fiscalía Especial del Estado, la policía detuvo al ministro de Planificación Territorial, Urbanismo y Bienes del Estado, Slaven Radunović, bajo sospecha de abuso de funciones. Es el primer arresto de un miembro del gabinete en la historia del país. También fueron detenidos la secretaria de Estado Milena Živanović y el empresario de apuestas Žarko Mitrović. El diario local Vijesti lo describió como uno de los mayores casos de corrupción en la historia de Montenegro. Radunović niega cualquier irregularidad, y la Fiscalía todavía no ha informado los cargos.
 
 **Fuentes:** [Balkan Insight — Montenegro Planning Minister Arrested in High-Level Corruption Probe](https://balkaninsight.com/2026/12/18/montenegro-planning-minister-arrested-in-high-level-corruption-probe/bi/) · [Infobae — Detenido un ministro de Montenegro por presunta corrupción en una operación sin precedentes en el país](https://infobae.com/america/agencias/2026/12/18/detenido-un-ministro-de-montenegro-por-presunta-corrupcion-en-una-operacion-sin-precedentes-en-el-pais)
+
+---
+
+## 20.12.2026
+
+### Lijo deja de investigar a Manuel Adorni por enriquecimiento ilícito y envía su causa patrimonial al fuero penal económico — Argentina
+El juez federal Ariel Lijo resolvió que el exjefe de Gabinete Manuel Adorni deje de ser investigado por enriquecimiento ilícito. La causa sobre su patrimonio pasó al fuero penal económico, que analizará una posible evasión fiscal. Lijo aceptó así el dictamen del fiscal Gerardo Pollicita del 6 de noviembre. La decisión no es un sobreseimiento ni establece que Adorni haya cometido un delito tributario. La causa por presunta malversación en los vuelos privados de febrero de 2026 sigue en el juzgado de Lijo.
+
+**Fuentes:** [elDiarioAR — Lijo cambió el eje de la causa contra Adorni: ya no se investiga corrupción sino una posible evasión](https://www.eldiarioar.com/politica/lijo-cambio-eje-causa-adorni-no-investiga-corrupcion-posible-evasion_1_13748654.html) · [El Argentino — Adorni: Lijo envió al fuero Penal Económico la causa por su patrimonio](https://elargentino.com.ar/politica/19/12/2026/adorni-lijo-envio-al-fuero-penal-economico-la-causa-por-su-patrimonio/)
