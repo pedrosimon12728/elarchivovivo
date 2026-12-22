@@ -1143,3 +1143,17 @@ Por orden de la Fiscalía Especial del Estado, la policía detuvo al ministro de
 El juez federal Ariel Lijo resolvió que el exjefe de Gabinete Manuel Adorni deje de ser investigado por enriquecimiento ilícito. La causa sobre su patrimonio pasó al fuero penal económico, que analizará una posible evasión fiscal. Lijo aceptó así el dictamen del fiscal Gerardo Pollicita del 6 de noviembre. La decisión no es un sobreseimiento ni establece que Adorni haya cometido un delito tributario. La causa por presunta malversación en los vuelos privados de febrero de 2026 sigue en el juzgado de Lijo.
 
 **Fuentes:** [elDiarioAR — Lijo cambió el eje de la causa contra Adorni: ya no se investiga corrupción sino una posible evasión](https://www.eldiarioar.com/politica/lijo-cambio-eje-causa-adorni-no-investiga-corrupcion-posible-evasion_1_13748654.html) · [El Argentino — Adorni: Lijo envió al fuero Penal Económico la causa por su patrimonio](https://elargentino.com.ar/politica/19/12/2026/adorni-lijo-envio-al-fuero-penal-economico-la-causa-por-su-patrimonio/)
+
+---
+
+## 21.12.2026
+
+### Sheinbaum prepara una iniciativa de extinción de dominio para quitar sus bienes a funcionarios condenados por corrupción — México
+En su conferencia matutina desde Tepic (Nayarit), la presidenta Claudia Sheinbaum anunció que su gobierno prepara una iniciativa de extinción de dominio para recuperar bienes y recursos obtenidos ilegalmente por servidores públicos. Según Expansión, el mecanismo se aplicaría a quienes sean declarados culpables de desviar o apropiarse de recursos públicos, y la idea es presentarlo en 2027. Sheinbaum sostuvo que no basta con que los responsables pasen un tiempo detenidos y después disfruten de lo robado. Por ahora es un anuncio, sin texto legal.
+
+**Fuentes:** [Expansión — El gobierno alista reforma para quitar bienes a funcionarios condenados por corrupción](https://politica.expansion.mx/presidencia/2026/12/21/extincion-de-dominio-proyecto-de-sheinbaum-vs-funcionarios) · [AM — Sheinbaum alista extinción de dominio para bienes de funcionarios corruptos](https://www.am.com.mx/nacional/2026/12/21/sheinbaum-alista-extincion-de-dominio-para-bienes-de-funcionarios-corruptos-1879976.html)
+
+### El Gobierno en funciones indulta parcialmente al exfiscal general Álvaro García Ortiz — España
+El Consejo de Ministros aprobó un indulto parcial para el exfiscal general del Estado Álvaro García Ortiz, condenado por el Tribunal Supremo en noviembre de 2025 a dos años de inhabilitación por revelación de datos reservados. El indulto reduce la inhabilitación a un mes. La decisión la tomó un gobierno en funciones poco antes del traspaso de poder al Partido Popular, que pedía dejarla en manos del próximo gobierno. La Moncloa sostiene que conceder indultos es una facultad legal del Consejo de Ministros, y recuerda que también la usaron gobiernos en funciones de Aznar y Rajoy.
+
+**Fuentes:** [Infobae — El Gobierno indulta al ex fiscal general del Estado por el "daño reputacional extraordinario" de su condena](https://www.infobae.com/espana/2026/12/21/el-ultimo-perdon-de-pedro-sanchez-el-indulto-a-alvaro-garcia-ortiz-que-desafiaria-al-tribunal-supremo-y-libraria-al-ex-fiscal-general-de-su-inhabilitacion/) · [Público — Así te hemos contado la última hora del indulto al ex fiscal general García Ortiz](https://www.publico.es/politica/tribunales/indulto-ex-fiscal-general-garcia-ortiz-directo.html)
