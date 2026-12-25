@@ -1190,3 +1190,17 @@ La Fiscalía Anticorrupción pidió que el juez José Luis Calama deje de instru
 Un tribunal condenó a seis años de prisión y una multa de 300 millones de rupias al exministro de Asuntos Religiosos Yaqut Cholil Qoumas, que ocupó el cargo entre 2020 y 2024. Según el fallo, abusó de su autoridad al repartir los cupos adicionales de peregrinación de 2023 y 2024 por partes iguales entre el Hajj regular subsidiado y el premium, aunque la ley limita el premium al 8%. El perjuicio al Estado se estimó en 622.090 millones de rupias. La Fiscalía pedía siete años y medio. Su exasesor especial Ishfah Abidal Aziz también recibió seis años. El fallo es del 22 de diciembre.
 
 **Fuentes:** [The Jakarta Post — Ex-religious minister Yaqut gets 6 years in jail in haj corruption case](https://www.thejakartapost.com/indonesia/2026/12/22/ex-religious-minister-yaqut-gets-6-years-in-jail-in-haj-corruption-case) · [The Star — Indonesian ex-minister jailed six years in haj corruption case](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/22/indonesian-ex-minister-jailed-six-years-in-haj-corruption-case)
+
+---
+
+## 24.12.2026
+
+### Tribunal de apelaciones eleva a 28 meses la condena de la líder de la Iglesia de la Unificación, Han Hak-ja, por soborno y malversación — Corea del Sur
+El Tribunal Superior de Seúl elevó de dos años a 28 meses la pena de prisión de Han Hak-ja, líder de la Iglesia de la Unificación. La condenó por una donación política ilegal de 100 millones de wones a un exdiputado del Partido del Poder Popular y por regalos de lujo a la ex primera dama Kim Keon Hee. Es la primera vez que un tribunal de apelaciones trata como malversación el traspaso de dinero de la iglesia, en contra de lo que había resuelto la primera instancia. La malversación se fijó en 134 millones de wones. La Fiscalía pedía 13 años. La iglesia dijo que recibe el fallo "con pesar" y que revisará la sentencia antes de decidir si recurre.
+
+**Fuentes:** [The Korea Times — Appeals court increases prison sentence for Unification Church leader by 4 months](https://www.koreatimes.co.kr/southkorea/politics/20261224/appeals-court-increases-prison-sentence-for-unification-church-leader-by-4-months) · [Korea JoongAng Daily — Unification Church leader Han Hak-ja sentenced to 28 months in bribery case](https://www.koreajoongangdaily.com/korea/court-extends-unification-church-leaders-prison-term-by-4-months/13040115)
+
+### Un jurado federal declara culpable de soborno a la exalcaldesa de Oakland Sheng Thao — Estados Unidos
+Un jurado federal declaró culpable a la exalcaldesa de Oakland Sheng Thao de los seis cargos de soborno y fraude en su contra. Según la Fiscalía, Thao hizo un pacto con una empresa local de reciclaje: le prometió contratos con la ciudad a cambio de ayuda para ganar la elección de 2022. Es la primera alcaldesa de Oakland condenada por soborno. También fueron declarados culpables su expareja Andre Jones y los empresarios David y Andy Duong. El veredicto es del 22 de diciembre.
+
+**Fuentes:** [The Oaklandside — Guilty: Sheng Thao convicted of bribery in Oakland](https://oaklandside.org/2026/12/22/thao-trial-verdict-duongs-jones-oakland-corruption/) · [The Spokesman-Review — Former Oakland Mayor Sheng Thao convicted of corruption](https://www.spokesman.com/stories/2026/dec/23/former-oakland-mayor-sheng-thao-convicted-of-corru/)
