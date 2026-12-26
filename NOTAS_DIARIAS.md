@@ -1204,3 +1204,17 @@ El Tribunal Superior de Seúl elevó de dos años a 28 meses la pena de prisión
 Un jurado federal declaró culpable a la exalcaldesa de Oakland Sheng Thao de los seis cargos de soborno y fraude en su contra. Según la Fiscalía, Thao hizo un pacto con una empresa local de reciclaje: le prometió contratos con la ciudad a cambio de ayuda para ganar la elección de 2022. Es la primera alcaldesa de Oakland condenada por soborno. También fueron declarados culpables su expareja Andre Jones y los empresarios David y Andy Duong. El veredicto es del 22 de diciembre.
 
 **Fuentes:** [The Oaklandside — Guilty: Sheng Thao convicted of bribery in Oakland](https://oaklandside.org/2026/12/22/thao-trial-verdict-duongs-jones-oakland-corruption/) · [The Spokesman-Review — Former Oakland Mayor Sheng Thao convicted of corruption](https://www.spokesman.com/stories/2026/dec/23/former-oakland-mayor-sheng-thao-convicted-of-corru/)
+
+---
+
+## 25.12.2026
+
+### Seguimiento — Yahir Acuña: la Fiscalía pide cárcel para el alcalde de Sincelejo y la audiencia se aplaza hasta el 30 de diciembre — Colombia
+La Fiscalía pidió prisión preventiva para el alcalde de Sincelejo, Yahir Acuña, y para otros cuatro procesados, por las presuntas irregularidades en convenios financiados con la sobretasa bomberil por más de $6.000 millones. Acuña y los otros cuatro se declararon inocentes. La audiencia, que se extendió por siete horas, fue suspendida y luego aplazada por segunda vez. Según Infobae, se retomará el miércoles 30 de diciembre, cuando respondan las defensas. El juez aún no ha decidido.
+
+**Fuentes:** [El Tiempo — Fiscalía pide que el alcalde Yahir Acuña sea enviado a la cárcel por escándalo de corrupción en Sincelejo](https://www.eltiempo.com/justicia/delitos/fiscalia-pide-que-el-alcalde-yahir-acuna-sea-enviado-a-la-carcel-por-escandalo-de-corrupcion-en-sincelejo-3611557) · [Infobae — Caso Yahir Acuña: aplazan por segunda vez audiencia que definirá si el alcalde de Sincelejo irá a prisión](https://www.infobae.com/colombia/2026/12/25/caso-yahir-acuna-aplazan-por-segunda-vez-audiencia-que-definira-si-el-alcalde-de-sincelejo-ira-a-prision/)
+
+### Condenan a 7 años y medio de cárcel a la exintendenta de Valenzuela, Mirtha Fernández, por desviar G. 1.199 millones — Paraguay
+El Tribunal de Sentencia Especializado en Delitos Económicos condenó a siete años y seis meses de prisión a Mirtha Fernández (PLRA), exintendenta de Valenzuela. La halló culpable de lesión de confianza y uso de documentos no auténticos, por el desvío de 1.199 millones de guaraníes durante su gestión de 2019. La Fiscalía pedía diez años. Otros cuatro acusados recibieron penas de entre dos años y medio y cuatro años, y dos fueron absueltos. Fernández tiene además arresto domiciliario en otra causa, por un presunto daño patrimonial de 299 millones de guaraníes en 2021 y 2022. El fallo es del 23 de diciembre.
+
+**Fuentes:** [ABC Color — Condenan a exintendenta de Valenzuela por corrupción](https://www.abc.com.py/politica/2026/12/23/condenan-a-exintendenta-de-valenzuela-por-corrupcion/) · [1000 Noticias — Condenan a 7 años y 6 meses de cárcel a la exintendenta de Valenzuela por corrupción](https://1000noticias.com.py/2026/12/23/condenan-a-7-anos-y-6-meses-de-carcel-a-la-exintendenta-de-valenzuela-por-corrupcion/)
