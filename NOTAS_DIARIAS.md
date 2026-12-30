@@ -1260,3 +1260,12 @@ El Tribunal Superior Anticorrupción condenó a seis años de prisión al exdipu
 La Justicia de Neuquén formuló cargos a una exfuncionaria del área de Recupero Financiero del Ministerio de Salud provincial. Según la acusación, entre el 1 de enero de 2025 y el 10 de junio de 2026 pidió anticipos de fondos que luego transfería a sus cuentas bancarias personales, por un total de $127.707.568,98.
 
 **Fuentes:** [Neuquén al Instante — Formulan cargos a una exfuncionaria por sustraer más de $127 millones de fondos públicos](https://www.neuquenalinstante.com.ar/noticias/2026/12/28/152064-formulan-cargos-a-una-exfuncionaria-por-sustraer-mas-de-127-millones-de-fondos-publicos) · [LM Neuquén — Acusan a una exfuncionaria provincial por sustraer más de 120 millones](https://www.lmneuquen.com/neuquen/acusan-una-exfuncionaria-provincial-sustraer-mas-120-millones-transferia-el-dinero-sus-cuentas-personales-n1266489)
+
+---
+
+## 29.12.2026
+
+### Nueva condena por soborno eleva a 13 años y medio la pena del exviceministro de Defensa ruso Timur Ivanov — Rusia
+El Tribunal de Distrito Simonovsky, en Moscú, declaró culpable al exviceministro de Defensa Timur Ivanov de recibir más de 1.400 millones de rublos en sobornos, principalmente del empresario de la construcción Alexander Fomin, a cambio de contratos del Ministerio de Defensa. El tribunal le impuso una multa de 500 millones de rublos, le retiró sus condecoraciones estatales y su rango en la administración pública. Esta condena se sumó a la de 13 años por malversación que recibió en julio de 2025, y la pena total quedó en 13 años y medio. Fomin recibió 8 años y medio de prisión. Ivanov no se declaró culpable, y el juicio fue a puerta cerrada.
+
+**Fuentes:** [The New Voice of Ukraine — Ivanov case: verdict for Shoigu's ex-deputy and Russian Defense Ministry corruption details](https://english.nv.ua/nation/ivanov-case-verdict-for-shoigu-s-ex-deputy-and-russian-defense-ministry-corruption-details-50671822.html) · [Defence24 — Shoigu's latest deputy convicted. 13.5 years in prison for taking bribes](https://defence24.com/armed-forces/shoigus-latest-deputy-convicted-135-years-in-prison-for-taking-bribes)
