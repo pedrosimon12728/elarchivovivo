@@ -1283,3 +1283,12 @@ El Juzgado de Garantía de Colina decretó prisión preventiva para 45 imputados
 La jueza Baloisa Marquínez condenó al expresidente panameño Ricardo Martinelli a 10 años (120 meses) de prisión por blanqueo de capitales en el caso Odebrecht, además de una multa de unos 11 millones de dólares. El exministro de Economía Frank De Lima recibió la pena más alta del juicio, 128 meses, y otros acusados fueron absueltos. Odebrecht reconoció haber pagado 59 millones de dólares en sobornos en Panamá durante el gobierno de Martinelli. Martinelli está asilado en Colombia, siguió el juicio por videoconferencia y puede apelar. Ya tenía una condena firme de unos 10 años y 8 meses en el caso New Business.
 
 **Fuentes:** [El Espectador — Expresidente panameño Martinelli es condenado a 10 años de cárcel por caso Odebrecht](https://www.elespectador.com/mundo/expresidente-martinelli-condenado-caso-odebrecht/) · [Bloomberg Línea — Expresidente de Panamá Ricardo Martinelli es condenado a 120 meses de prisión por caso Odebrecht](https://www.bloomberglinea.com/latinoamerica/panama/expresidente-de-panama-ricardo-martinelli-es-condenado-a-120-meses-de-prision-por-caso-odebrecht/)
+
+---
+
+## 31.12.2026
+
+### Seguimiento — Yahir Acuña: la jueza aplaza hasta el 4 de enero la decisión sobre si envía a prisión al alcalde de Sincelejo — Colombia
+La jueza Primera Penal Municipal de Sincelejo suspendió la audiencia en la que debía decidir la medida de aseguramiento contra el alcalde Yahir Acuña y otros cuatro procesados. Los cinco están detenidos desde el 16 de diciembre por los convenios financiados con la sobretasa bomberil. La audiencia continuará el lunes 4 de enero de 2027. La Fiscalía pide que los cinco queden en prisión, y la Procuraduría respaldó ese pedido durante la diligencia. El 30 de diciembre la audiencia ya se había suspendido a pedido de un abogado defensor.
+
+**Fuentes:** [Semana — Jueza suspende audiencia en la que decidían si Yahir Acuña y otros capturados iban a la cárcel](https://www.semana.com/nacion/barranquilla/articulo/jueza-suspende-audiencia-en-la-que-decidian-si-yahir-acuna-y-otros-capturados-iban-a-la-carcel-por-presuntos-hechos-de-corrupcion/202603/) · [724 Noticias — Alcalde Yahir Acuña y otros cuatro procesados esperan hasta enero por una medida de aseguramiento](https://724noticias.com.co/2026/12/31/yahir-acuna-medida-aseguramiento-audiencia-enero-2027/)
